@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Sistem Pakar Penyakit Tanaman</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Sistem Pakar Diagnosa Penyakit Tanaman Cabai</h1>
+    <p>Pilih gejala yang dialami tanaman:</p>
+
+    <form id="formGejala">
+        <label><input type="checkbox" value="G1"> Daun menguning</label><br>
+        <label><input type="checkbox" value="G2"> Batang layu</label><br>
+        <label><input type="checkbox" value="G3"> Akar membusuk</label><br>
+        <label><input type="checkbox" value="G4"> Bercak hitam pada buah</label><br>
+        <label><input type="checkbox" value="G5"> Pertumbuhan terhambat</label><br>
+        <label><input type="checkbox" value="G6"> Daun keriting</label><br>
+        <label><input type="checkbox" value="G7"> Buah rontok</label><br>
+        <label><input type="checkbox" value="G8"> Batang menghitam</label><br><br>
+
+        <button type="button" onclick="diagnosa()">Diagnosa</button>
+    </form>
+
+    <div id="hasil"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
