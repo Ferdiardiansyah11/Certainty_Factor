@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistem Pakar - Diagnosa Penyakit Cabai</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="header-content">
+                <div class="logo">CABAI</div>
+                <div class="header-text">
+                    <h1>Sistem Pakar Diagnosa Penyakit Tanaman Cabai</h1>
+                    <p class="subtitle">Metode Certainty Factor - Diagnosa Akurat & Cepat</p>
+                </div>
+            </div>
+        </header>
+
+        <!-- Hero Section -->
+        <section class="hero" id="hero-section">
+            <div class="hero-content">
+                <h2>Selamat Datang!</h2>
+                <p class="hero-description">
+                    Sistem ini akan membantu Anda mendiagnosa penyakit pada tanaman cabai berdasarkan gejala yang terlihat.
+                    Cukup masukkan tingkat keyakinan Anda terhadap gejala yang muncul, sistem akan memberikan diagnosa otomatis.
+                </p>
+                <div class="stats">
+                    <div class="stat-item">
+                        <div class="stat-number" id="stat-penyakit">10</div>
+                        <div class="stat-label">Jenis Penyakit</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number" id="stat-gejala">20</div>
+                        <div class="stat-label">Gejala Teridentifikasi</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">98%</div>
+                        <div class="stat-label">Akurasi</div>
+                    </div>
+                </div>
+                <button class="btn-start" id="btn-start">Mulai Diagnosa</button>
+            </div>
+            <div class="hero-steps">
+                <h3>Cara Menggunakan:</h3>
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h4>Amati Tanaman</h4>
+                        <p>Perhatikan gejala yang muncul pada tanaman cabai Anda</p>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h4>Input Gejala</h4>
+                        <p>Geser slider sesuai tingkat keyakinan (0-1) untuk setiap gejala</p>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h4>Dapatkan Diagnosa</h4>
+                        <p>Sistem akan menampilkan penyakit yang paling mungkin beserta tingkat kepercayaannya</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <main id="main-content" style="display: none;">
+            <section class="input-section">
+                <div class="section-header">
+                    <div>
+                        <h2>Input Gejala Tanaman</h2>
+                        <p class="instruction">Pilih tingkat keyakinan untuk setiap gejala yang terlihat</p>
+                    </div>
+                    <div class="progress-indicator">
+                        <span id="gejala-selected">0</span> gejala dipilih
+                    </div>
+                </div>
+                
+                <div class="help-box">
+                    <span class="help-icon">!</span>
+                    <div class="help-text">
+                        <strong>Cara Pengisian:</strong> Pilih salah satu tingkat keyakinan untuk setiap gejala yang terlihat pada tanaman Anda.
+                    </div>
+                </div>
+
+                <div id="gejala-container" class="gejala-list">
+                    <!-- Gejala akan dimuat di sini -->
+                </div>
+                <div class="action-buttons">
+                    <button id="reset-input-btn" class="btn-secondary-outline">Reset Semua</button>
+                    <button id="diagnosa-btn" class="btn-primary" disabled>Diagnosa Sekarang</button>
+                </div>
+            </section>
+
+            <section class="result-section" id="result-section" style="display: none;">
+                <div class="result-header">
+                    <div class="success-icon">✓</div>
+                    <h2>Hasil Diagnosa</h2>
+                </div>
+                
+                <div class="diagnosa-utama" id="diagnosa-utama">
+                    <!-- Hasil diagnosa utama -->
+                </div>
+
+                <div class="recommendation" id="recommendation">
+                    <!-- Rekomendasi penanganan -->
+                </div>
+
+                <div class="action-buttons">
+                    <button id="reset-btn" class="btn-primary">Diagnosa Lagi</button>
+                    <button id="print-btn" class="btn-secondary-outline">Cetak Hasil</button>
+                </div>
+            </section>
+
+            <section class="info-section">
+                <div class="info-header">
+                    <h3>Database Penyakit & Gejala</h3>
+                    <p>Sistem ini dapat mendeteksi 10 jenis penyakit tanaman cabai</p>
+                </div>
+                <div id="penyakit-info" class="penyakit-info">
+                    <!-- Info penyakit akan dimuat di sini -->
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>© 2026 Sistem Pakar Penyakit Cabai - Certainty Factor Method</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

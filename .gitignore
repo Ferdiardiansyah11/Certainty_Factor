@@ -1,0 +1,28 @@
+# Go vendor directory
+backend/vendor/
+
+# Go build outputs
+backend/*.exe
+backend/*.dll
+backend/*.so
+backend/*.dylib
+
+# Test binaries
+backend/*.test
+
+# Output of the go coverage tool
+backend/*.out
+
+# IDE specific files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS specific files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
